@@ -1,0 +1,8 @@
+mlops_env/
+__pycache__/
+*.pyc
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+.DS_Store
